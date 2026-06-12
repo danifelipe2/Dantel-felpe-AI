@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dantel Felipe AI</title>
+
+    <!-- Iconos -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dark-theme">
+
+    <!-- ========================= -->
+    <!-- SIDEBAR -->
+    <!-- ========================= -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <i class="fa-solid fa-robot"></i>
+            <span>Dantel Felipe AI</span>
+        </div>
+
+        <nav class="menu">
+
+            <button onclick="showModule('dashboard')">
+                <i class="fa-solid fa-house"></i>
+                Inicio
+            </button>
+
+            <button onclick="showModule('chat')">
+                <i class="fa-solid fa-comments"></i>
+                Chat IA
+            </button>
+
+            <button onclick="showModule('word')">
+                <i class="fa-solid fa-file-word"></i>
+                Word
+            </button>
+
+            <button onclick="showModule('excel')">
+                <i class="fa-solid fa-table"></i>
+                Excel
+            </button>
+
+            <button onclick="showModule('powerpoint')">
+                <i class="fa-solid fa-file-powerpoint"></i>
+                PowerPoint
+            </button>
+
+            <button onclick="showModule('documents')">
+                <i class="fa-solid fa-file-lines"></i>
+                Generador
+            </button>
+
+            <button onclick="showModule('learning')">
+                <i class="fa-solid fa-graduation-cap"></i>
+                Aprendizaje
+            </button>
+
+        </nav>
+
+        <div class="bottom-menu">
+
+            <button id="themeButton" onclick="toggleTheme()">
+                🌙 Cambiar tema
+            </button>
+
+        </div>
+
+    </aside>
+
+    <!-- ========================= -->
+    <!-- CONTENIDO -->
+    <!-- ========================= -->
+
+    <main class="main-content">
+
+        <!-- Dashboard -->
+
+        <section id="dashboard" class="module active">
+
+            <div class="hero">
+
+                <div>
+
+                    <h1>
+                        Bienvenido a Dantel Felipe AI 🚀
+                    </h1>
+
+                    <p>
+                        Tu asistente inteligente para Word,
+                        Excel y PowerPoint.
+                        Responde preguntas, crea documentos,
+                        explica fórmulas y ayuda a aprender
+                        paso a paso.
+                    </p>
+
+                </div>
+
+                <div class="hero-icon">
+                    🤖
+                </div>
+
+            </div>
+
+            <div class="cards">
+
+                <div class="card" onclick="showModule('chat')">
+
+                    <h2>💬 Chat IA</h2>
+
+                    <p>
+                        Haz preguntas como si estuvieras
+                        usando ChatGPT.
+                    </p>
+
+                </div>
+
+                <div class="card" onclick="showModule('word')">
+
+                    <h2>📄 Word</h2>
+
+                    <p>
+                        Crear informes, cartas,
+                        documentos y formato APA.
+                    </p>
+
+                </div>
+
+                <div class="card" onclick="showModule('excel')">
+
+                    <h2>📊 Excel</h2>
+
+                    <p>
+                        Explicación de fórmulas,
+                        gráficos y tablas.
+                    </p>
+
+                </div>
+
+                <div class="card" onclick="showModule('powerpoint')">
+
+                    <h2>📽️ PowerPoint</h2>
+
+                    <p>
+                        Diseña presentaciones
+                        modernas y profesionales.
+                    </p>
+
+                </div>
+
+                <div class="card" onclick="showModule('documents')">
+
+                    <h2>📝 Generador</h2>
+
+                    <p>
+                        Crea documentos con IA
+                        en segundos.
+                    </p>
+
+                </div>
+
+                <div class="card" onclick="showModule('learning')">
+
+                    <h2>🎓 Aprendizaje</h2>
+
+                    <p>
+                        Aprende informática,
+                        ofimática e inteligencia artificial.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+        <!-- ========================= -->
+        <!-- CHAT IA -->
+        <!-- ========================= -->
+
+        <section id="chat" class="module">
+
+            <h1>💬 Chat Inteligente</h1>
+
+            <div class="chat-container">
+
+                <div id="chatMessages" class="chat-messages">
+
+                    <div class="bot-message">
+                        <strong>Dantel Felipe AI:</strong><br>
+                        ¡Hola! 👋 Soy tu asistente virtual.
+                        Puedo ayudarte con Word, Excel,
+                        PowerPoint, programación, IA y mucho más.
+                    </div>
+
+                </div>
+
+                <div class="chat-input">
+
+                    <input
+                        type="text"
+                        id="userInput"
+                        placeholder="Escribe tu pregunta..."
+                    >
+
+                    <button onclick="sendMessage()">
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ========================= -->
+        <!-- WORD -->
+        <!-- ========================= -->
+
+        <section id="word" class="module">
+
+            <h1>📄 Asistente de Word</h1>
+
+            <div class="cards">
+
+                <div class="card">
+                    <h2>Crear Informes</h2>
+                    <p>
+                        Genera informes profesionales,
+                        académicos y empresariales.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h2>Formato APA</h2>
+                    <p>
+                        Ayuda para referencias,
+                        márgenes y citas.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h2>Corrección</h2>
+                    <p>
+                        Mejora ortografía, gramática
+                        y redacción automáticamente.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="assistant-box">
+
+                <h3>Pregunta rápida</h3>
+
+                <input
+                    id="wordQuestion"
+                    placeholder="Ejemplo: ¿Cómo hago una tabla de contenido?"
+                >
+
+                <button onclick="answerWord()">
+                    Obtener respuesta
+                </button>
+
+                <div
+                    id="wordAnswer"
+                    class="answer-box"
+                ></div>
+
+            </div>
+
+        </section>
+
+        <!-- ========================= -->
+        <!-- EXCEL -->
+        <!-- ========================= -->
+
+        <section id="excel" class="module">
+
+            <h1>📊 Asistente de Excel</h1>
+
+            <div class="cards">
+
+                <div class="card">
+                    <h2>Fórmulas</h2>
+                    <p>
+                        SUMA, BUSCARV,
+                        SI, PROMEDIO,
+                        CONTAR y más.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h2>Gráficos</h2>
+                    <p>
+                        Aprende a crear gráficos
+                        de barras, líneas y pastel.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h2>Análisis</h2>
+                    <p>
+                        Interpreta datos
+                        de forma sencilla.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="fake-chart">
+
+                <div class="bar" style="height:40%;"></div>
+                <div class="bar" style="height:80%;"></div>
+                <div class="bar" style="height:65%;"></div>
+                <div class="bar" style="height:90%;"></div>
+                <div class="bar" style="height:55%;"></div>
+
+            </div>
+
+            <div class="assistant-box">
+
+                <input
+                    id="excelQuestion"
+                    placeholder="Pregunta sobre Excel..."
+                >
+
+                <button onclick="answerExcel()">
+                    Consultar
+                </button>
+
+                <div
+                    id="excelAnswer"
+                    class="answer-box"
+                ></div>
+
+            </div>
+
+        </section>
+        <!-- ========================= -->
+        <!-- POWERPOINT -->
+        <!-- ========================= -->
+
+        <section id="powerpoint" class="module">
+
+            <h1>📽️ Asistente de PowerPoint</h1>
+
+            <div class="cards">
+
+                <div class="card">
+                    <h2>🎨 Diseño Inteligente</h2>
+                    <p>
+                        Obtén sugerencias para crear diapositivas modernas,
+                        limpias y profesionales.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h2>📝 Estructura</h2>
+                    <p>
+                        Organiza introducción, desarrollo y conclusión
+                        para tus exposiciones.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h2>🎤 Consejos</h2>
+                    <p>
+                        Aprende técnicas para hablar en público y mejorar
+                        tus presentaciones.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="assistant-box">
+
+                <input
+                    id="pptQuestion"
+                    type="text"
+                    placeholder="Pregunta sobre PowerPoint..."
+                >
+
+                <button onclick="answerPowerPoint()">
+                    Obtener ayuda
+                </button>
+
+                <div
+                    id="pptAnswer"
+                    class="answer-box"
+                ></div>
+
+            </div>
+
+        </section>
+
+        <!-- ========================= -->
+        <!-- GENERADOR DE DOCUMENTOS -->
+        <!-- ========================= -->
+
+        <section id="documents" class="module">
+
+            <h1>📝 Generador Inteligente de Documentos</h1>
+
+            <div class="cards">
+
+                <div class="card">
+                    <h2>📄 Informe</h2>
+                    <p>
+                        Crea informes profesionales en segundos.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h2>📚 Ensayo</h2>
+                    <p>
+                        Genera textos académicos organizados.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h2>📨 Carta</h2>
+                    <p>
+                        Redacta cartas formales e informales.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h2>📋 Resumen</h2>
+                    <p>
+                        Resume información de forma clara y sencilla.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="assistant-box">
+
+                <input
+                    id="documentTopic"
+                    type="text"
+                    placeholder="Ejemplo: Informe sobre Inteligencia Artificial"
+                >
+
+                <button onclick="generateDocument()">
+                    Generar documento
+                </button>
+
+                <div
+                    id="documentResult"
+                    class="answer-box"
+                ></div>
+
+            </div>
+
+        </section>
+
+        <!-- ========================= -->
+        <!-- CENTRO DE APRENDIZAJE -->
+        <!-- ========================= -->
+
+        <section id="learning" class="module">
+
+            <h1>🎓 Centro de Aprendizaje</h1>
+
+            <div class="cards">
+
+                <div class="card">
+                    <h2>💻 Programación</h2>
+                    <p>
+                        Aprende HTML, CSS, JavaScript y Python.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h2>📄 Microsoft Word</h2>
+                    <p>
+                        Informes, referencias, formato APA y edición.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h2>📊 Microsoft Excel</h2>
+                    <p>
+                        Fórmulas, tablas dinámicas y gráficos.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h2>📽️ PowerPoint</h2>
+                    <p>
+                        Presentaciones modernas y técnicas de exposición.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h2>🤖 Inteligencia Artificial</h2>
+                    <p>
+                        Conceptos, aplicaciones y herramientas actuales.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h2>🌐 Desarrollo Web</h2>
+                    <p>
+                        Construye sitios web modernos paso a paso.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- ========================= -->
+    <!-- SCRIPT -->
+    <!-- ========================= -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
